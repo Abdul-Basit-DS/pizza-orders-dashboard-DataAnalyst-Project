@@ -1,6 +1,6 @@
 # Pizza Sales Dashboard
 
-![Pizza Sales Dashboard Screenshot](https://i.imgur.com/eBf7pT2.png)
+---<img width="936" height="516" alt="image" src="https://github.com/user-attachments/assets/a1028d57-33e3-444c-bd5a-955e79bad2f2" />
 
 This project is a detailed **data analysis** of pizza sales, created using **SQL** for data manipulation and **Microsoft Excel** for building a comprehensive, interactive dashboard. The goal was to transform raw sales data into actionable business insights.
 
@@ -27,10 +27,10 @@ This project is a detailed **data analysis** of pizza sales, created using **SQL
 
 1.  **Clone the Repository:**
     ```bash
-    git clone [https://github.com/](https://github.com/)[Your-Username]/[Your-Repository-Name].git
+    git clone https://github.com/Abdul-Basit-DS/pizza-orders-dashboard-DataAnalyst-Project.git
     ```
 2.  **Explore the SQL Queries:** Review the SQL scripts to understand the data manipulation and analysis process.
 3.  **Open the Excel Dashboard:** Open the Excel workbook to interact with the dashboard and explore the data visualizations.
 
----<img width="936" height="516" alt="image" src="https://github.com/user-attachments/assets/a1028d57-33e3-444c-bd5a-955e79bad2f2" />
+
 
